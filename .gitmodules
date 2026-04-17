@@ -1,0 +1,3 @@
+[submodule "Inner"]
+	path = Inner
+	url = https://github.com/Shadab1617/Inner.git
